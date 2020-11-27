@@ -32,11 +32,6 @@
 * [CLI can be 235x faster than your hadoop cluster](https://adamdrake.com/command-line-tools-can-be-235x-faster-than-your-hadoop-cluster.html)
 * [Using AWK to parse an html file](http://www.unix.com/shell-programming-and-scripting/251550-awk-parse-html-file.html)
 
-
-## References
-
-* [The awk POSIX Specification](https://pubs.opengroup.org/onlinepubs/009696799/utilities/awk.html)
-
 ## Modules - Libraries including many functions
 
 * [e36freak's awk libs](https://github.com/e36freak/awk-libs)
@@ -44,7 +39,8 @@
 
 ## Books
 
-* [Gawk](https://www.gnu.org/software/gawk/manual/html_node/index.html)
+* [Gawk](https://www.gnu.org/software/gawk/manual/)
+* [The awk POSIX Specification](https://pubs.opengroup.org/onlinepubs/009696799/utilities/awk.html)
 
 ## Formats
 
@@ -93,3 +89,4 @@
 
 * [The awk wiki archive](https://web.archive.org/web/20160417004908/http://awk.info/)
 * [The awk channel wiki](http://awk.freeshell.org/?action=index)
+* [#awk faq](http://awk.freeshell.org/Frequently_Asked_Questions)
