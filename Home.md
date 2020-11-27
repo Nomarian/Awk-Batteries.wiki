@@ -23,6 +23,7 @@
 
 * [awk.help](http://www.cs.princeton.edu/courses/archive/spr15/cos333/awk.help)
 * [snipcademy introduction to awk](https://snipcademy.com/shell-scripting-awk#introduction-to-awk)
+* [learn gawk by example](https://github.com/learnbyexample/learn_gnuawk/blob/master/gnu_awk.md)
 
 ## Articles
 
@@ -43,7 +44,7 @@
 
 ## Books
 
-[Gawk](https://www.gnu.org/software/gawk/manual/html_node/index.html)
+* [Gawk](https://www.gnu.org/software/gawk/manual/html_node/index.html)
 
 ## Formats
 
@@ -71,7 +72,7 @@
 * [ii](https://tools.suckless.org/ii) _A FIFO based irc client which you can use any language easily_
 * [jj](https://github.com/aaronNGi/jj) _An evolution of ii_
 * [rhawk](https://github.com/Andy753421/rhawk)
-* [awkbot](https://github.com/ssmccoy/awkbot)
+* [awk IRC bot](https://github.com/ssmccoy/awkbot)
 
 ## Videos
 
@@ -81,8 +82,6 @@
 
 ## Interesting things
 
-* [awk IRC bot](https://github.com/ssmccoy/awkbot)
-* [learn gawk by example](https://github.com/learnbyexample/learn_gnuawk/blob/master/gnu_awk.md)
 * [lzw decompressor in awk](https://github.com/patsie75/awk-lzw)
 * [Patsie's first person shooter in gawk!](https://github.com/patsie75/awk-fps)
 * [Patsie's Draw 3D objects on your terminal with awk](https://github.com/patsie75/awk-3d)
