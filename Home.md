@@ -13,6 +13,9 @@
 
 * [GOW](https://github.com/bmatzelle/gow) _Lightweight alternative to cygwin. comes with awk.exe_
 * [AT&T Toolkit](https://github.com/att/ast)
+* [AT&T Toolkit Uwin](https://github.com/att/uwin)
+* [acme-sac](https://code.google.com/archive/p/acme-sac/) _Contains an awk.exe as well as many inferno utilities_
+* [AT&T UWin](https://web.archive.org/web/20131104073434/http://www2.research.att.com/~astopen/download/)
 
 **Wrappers**
 
