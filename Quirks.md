@@ -46,10 +46,11 @@ awk 'BEGIN{1 && y=2 && y=4;print y}'
 1
 ```
 
-This would set y to 1, this is because to awk, your expression is actual _1 && y= (2 && y=4)_
+This would set y to 1, this is because to awk, your expression is actually
+
+`1 && y= (2 && y=4)`
 
 instead use
-
 
 ```
 awk 'BEGIN{1 && (y=2) && y=4;print y}'
