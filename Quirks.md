@@ -1,6 +1,3 @@
-# Quirks
-
-
 ## setting RS to "" doesn't actually mean anything
 
 Suppose we want to absorb all the input to memory.
