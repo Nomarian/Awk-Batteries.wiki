@@ -56,3 +56,6 @@ awk 'BEGIN{1 && (y=2) && y=4;print y}'
 4
 ```
 
+## No conversions to ascii characters
+
+if you want to evaluate a hex string to convert it to a character it is not possible.
