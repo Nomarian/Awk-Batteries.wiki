@@ -46,7 +46,7 @@ awk 'BEGIN{1 && y=2 && y=4;print y}'
 1
 ```
 
-This would set y to 1, this is because y is setting (maybe?) to true, which is what the && is returning
+This would set y to 1, this is because to awk, your expression is actual _1 && y= (2 && y=4)_
 
 instead use
 
