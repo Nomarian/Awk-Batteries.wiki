@@ -87,3 +87,22 @@ With this interchangeable code
 ```
 
 You'd expect both of them to behave the same, however, they will not.
+
+
+## Portable BEGINFILE
+
+Gawk offers the handy BEGINFILE and ENDFILE pattern
+
+Although a BEGINFILE can be mimicked in portable awk, ENDFILE cannot.
+
+If you want to mimic BEGINFILE, use
+
+```
+FNR==NR {lastfilename=FILENAME}
+lastfilename!=FILENAME {
+ # Your code here
+ lastfilename=FILENAME
+}
+```
+
+By keeping note of the last FILENAME switch, we can mimic a BEGINFILE, do note that you can also semi mimic an ENDFILE in the BEGINFILE above, however you will need to also handle the last file in the END pattern, for more information look at Commands/wc.awk
