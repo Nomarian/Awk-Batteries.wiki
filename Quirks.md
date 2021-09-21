@@ -106,3 +106,14 @@ lastfilename!=FILENAME {
 ```
 
 By keeping note of the last FILENAME switch, we can mimic a BEGINFILE, do note that you can also semi mimic an ENDFILE in the BEGINFILE above, however you will need to also handle the last file in the END pattern, for more information look at Commands/wc.awk
+
+
+## Mimicking input from awk
+
+By default awk will read from stdin, but what if you want to read from a specific file in a directory?
+
+Well, you should use change ARGV and also increase ARGC, the best method is below
+
+```
+BEGIN{ARGV[ARGC++]="/a/file"}
+```
