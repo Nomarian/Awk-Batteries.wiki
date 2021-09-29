@@ -125,6 +125,9 @@ END {
 }
 ```
 
+* [e36freaks csv module](https://github.com/e36freak/awk-libs/blob/master/csv.awk)
+* [My csv unit for streaming](https://github.com/Nomarian/Awk-Batteries/blob/master/Units/csv.awk)
+
 
 ***
 
