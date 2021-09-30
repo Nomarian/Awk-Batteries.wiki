@@ -16,7 +16,7 @@ If you don't know awk, Please read the manpage before reading.
 
 ## tl;dr
 
-put [csv.awk](https://github.com/Nomarian/Awk-Batteries/blob/master/Units/csv.awk) in your $AWKPATH and just `awk -f $AWKPATH/csv.awk -e '{your script}'`
+put [csv.awk](https://github.com/Nomarian/Awk-Batteries/blob/master/Units/ucsv.awk) in your $AWKPATH and just `awk -f $AWKPATH/csv.awk -e '{your script}'`
 
 Put `export AWKPATH=$HOME/Langs/Awk:/usr/share/awk` in your ~/.profile
 
