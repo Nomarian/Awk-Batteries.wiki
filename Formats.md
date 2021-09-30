@@ -1,6 +1,6 @@
 # Before reading
 
-Please read the manpage before reading.
+If you don't know awk, Please read the manpage before reading.
 * [gawk manual](https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html#Splitting-By-Content)
 
 ### Vocabulary
