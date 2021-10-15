@@ -28,6 +28,8 @@
 * [snipcademy introduction to awk](https://snipcademy.com/shell-scripting-awk#introduction-to-awk)
 * [learn gawk by example](https://github.com/learnbyexample/learn_gnuawk/blob/master/gnu_awk.md)
 * [Learn X in Y Minutes](https://learnxinyminutes.com/docs/awk/)
+* [Apple awkward](https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/Howawk-ward/Howawk-ward.html)
+
 ## Articles
 
 * [What's the most robust way to parse csv using awk Stack overflow answer](https://stackoverflow.com/questions/45420535/whats-the-most-robust-way-to-efficiently-parse-csv-using-awk)
