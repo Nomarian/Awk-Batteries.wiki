@@ -22,6 +22,11 @@
 * [awkenough](https://github.com/dubiousjim/awkenough)
 * [runawk](https://github.com/cheusov/runawk)
 
+## Compilers
+
+* [AWKA](https://github.com/noyesno/awka) - Revive awka - Awk to C Compiler
+* [Tawk](https://usenet.id/67bd90eb$0$714$14726298@news.sunsite.dk)
+
 ## Tutorials
 
 * [awk.help](http://www.cs.princeton.edu/courses/archive/spr15/cos333/awk.help)
